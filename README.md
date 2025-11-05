@@ -1,2 +1,4 @@
 # server-stat-performances
-le repos contient un fichier bash dan lequel il y'a un script qui afficher les details sur le serveur
+le repos contient un fichier bash dans lequel il y'a un des ligne de script qui affichent les details sur l'utilisation de la memoire, du disque... du serveur
+
+https://roadmap.sh/projects/server-stats
